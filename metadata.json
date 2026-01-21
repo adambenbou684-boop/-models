@@ -1,0 +1,7 @@
+{
+  "name": "Kabira Mobility - The Electric Future",
+  "description": "Experience the next generation of electric motorcycles. Kabira Mobility offers high-performance, eco-friendly bikes designed for the modern rider.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
